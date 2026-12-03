@@ -8,7 +8,7 @@ An editorial, interactive web application for **Qeelo Ice Cream**, a boutique ha
 
 * **Interactive Qeelo Palette:** A dynamic scroll-triggered hero reel showcasing featured flavors with unique color shifts, ambient moods, and custom imagery.
 * **Menu & Flavors:** Interactive showcase of signature, seasonal, local, and classic ice cream flavors.
-* **Store Locator:** View current operational locations and upcoming branches in Lahore.
+* **Store Locator:** View current operational locations and upcoming branches in Lahore
 * **Responsive Design:** Fully mobile-friendly and optimized for smooth scrolling across device sizes.
 
 ---
